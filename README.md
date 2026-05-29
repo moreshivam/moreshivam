@@ -29,13 +29,13 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 
 ## What I Do
 
-| Area | Details |
-|------|---------|
-| **Agentic AI** | LangGraph multi-agent workflows for autonomous task planning, document reasoning & intelligent routing |
-| **RAG Pipelines** | End-to-end retrieval pipelines with vector databases, semantic search & LLM-based response generation |
-| **LLMOps** | Token monitoring, cost tracking, latency metrics & LangSmith tracing for production observability |
-| **AI Serving** | FastAPI services for query routing, document retrieval & LLM response generation at scale |
-| **Java Backend** | Distributed microservices with Spring Boot, Kafka event pipelines & Resilience4j fault tolerance |
+| Area              | Details                                                                                                |
+| ----------------- | ------------------------------------------------------------------------------------------------------ |
+| **Agentic AI**    | LangGraph multi-agent workflows for autonomous task planning, document reasoning & intelligent routing |
+| **RAG Pipelines** | End-to-end retrieval pipelines with vector databases, semantic search & LLM-based response generation  |
+| **LLMOps**        | Token monitoring, cost tracking, latency metrics & LangSmith tracing for production observability      |
+| **AI Serving**    | FastAPI services for query routing, document retrieval & LLM response generation at scale              |
+| **Java Backend**  | Distributed microservices with Spring Boot, Kafka event pipelines & Resilience4j fault tolerance       |
 
 ---
 
@@ -85,29 +85,8 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 
 ## Featured Projects
 
-### 🏦 FinSight — AI-Integrated Banking Application
-> Secure banking app with an AI-powered chatbot for customer assistance, transaction Q&A & personalised investment recommendations
-
-**Stack:** `Java 21` `Spring Boot` `ReactJS` `MongoDB` `Kafka` `LangGraph` `LLMs` `RAG` `Agentic AI` `OAuth2/JWT`
-
-- LangGraph + LLMs + RAG pipelines for conversational banking assistance
-- Kafka-based real-time notifications & event-driven architecture
-- ReactJS dashboard with spending analytics & AI-driven financial insights
-
----
-
-### 🛒 SmartCart — AI-Powered E-Commerce Platform
-> E-commerce platform with an AI assistant for natural language product search, intelligent recommendations & conversational order placement
-
-**Stack:** `Java 21` `Spring Boot` `ReactJS` `MongoDB` `Kafka` `LangChain` `LangGraph` `RAG` `OpenAI API`
-
-- Modular monolith architecture with Kafka for inventory sync & order tracking
-- LangChain + LangGraph + RAG for intelligent product discovery
-- JWT-based authentication & secure end-to-end order workflows
-
----
-
 ### 🤖 [RAG-Basic-Advance](https://github.com/moreshivam/RAG-Basic-Advance)
+
 > Progressive RAG from foundational retrieval to advanced strategies — CRAG, Adaptive RAG, Self-RAG
 
 **Stack:** `Python` `LangChain` `Groq` `ChromaDB`
@@ -115,6 +94,7 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 ---
 
 ### 🎬 [AI Video Assistant with RAG](https://github.com/moreshivam/ai-video-assistant-with-rag)
+
 > Transcribes, summarizes & extracts insights from YouTube videos with conversational capabilities
 
 **Stack:** `Python` `Groq LLaMA` `Mistral AI` `ChromaDB` `LangChain`
@@ -140,23 +120,19 @@ PTC India — SDE Intern                                  Aug 2022 – Sep 2022 
 
 ## Certifications & Awards
 
-| Badge | Certification | Date |
-|-------|--------------|------|
-| ☁️ | **AWS Certified Cloud Practitioner** (CLF-C02) | Jan 2025 |
-| 🔷 | **Microsoft Azure Fundamentals** (AZ-900) | Jan 2023 |
-| 🎓 | **Tech Expressway — Java Full Stack Development**, Accenture | Jun 2023 |
-| 🏆 | **Extra Mile Award**, Accenture — exceptional dedication & contributions | Nov 2023 |
-| ⭐ | **Performance Recognition Award** at Accenture — 3× recipient | — |
+| Badge | Certification                                                            | Date     |
+| ----- | ------------------------------------------------------------------------ | -------- |
+| ☁️    | **AWS Certified Cloud Practitioner** (CLF-C02)                           | Jan 2025 |
+| 🔷    | **Microsoft Azure Fundamentals** (AZ-900)                                | Jan 2023 |
+| 🎓    | **Tech Expressway — Java Full Stack Development**, Accenture             | Jun 2023 |
+| 🏆    | **Extra Mile Award**, Accenture — exceptional dedication & contributions | Nov 2023 |
+| ⭐    | **Performance Recognition Award** at Accenture — 3× recipient            | —        |
 
 ---
 
 ## GitHub Stats
 
 <div align="center">
-
-![Shivam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=moreshivam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=moreshivam&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=moreshivam&theme=tokyonight&hide_border=true)
 
