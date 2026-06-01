@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Shivam%20More&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%7C%20LangChain%20%C2%B7%20LangGraph%20%C2%B7%20RAG%20%C2%B7%20Java%20%7C%20Accenture&descAlignY=60&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Shivam%20More&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%7C%20RAG%20%C2%B7%20LangGraph%20%C2%B7%20Agentic%20AI%20%C2%B7%20MCP%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%7C%20BFSI&descAlignY=60&descSize=17" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shivam-more-11055130b)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moreshivam20@gmail.com)
@@ -15,11 +15,11 @@
 
 **AI Engineer** at **Accenture** with **3.7+ years** of experience building production-grade intelligent AI systems for enterprise **BFSI** clients.
 
-At Accenture, I built a **production RAG-based banking assistant**, **LangGraph multi-agent workflows**, and a **FastAPI AI serving layer** for **TIAA** — a leading US wealth management firm — powering systems that process **100K+ daily financial transactions**.
+At Accenture, I built a **production RAG-based banking assistant**, **LangGraph multi-agent workflows**, a **TIAA Investment Plan Advisor** (ReAct agentic AI), and a **FastAPI AI serving layer** for **TIAA** — a leading US wealth management firm — powering systems that process **100K+ daily financial transactions**.
 
 ```
 🏢  Software Development Analyst @ Accenture  |  Pune, India
-🤖  Specialization: RAG · LangGraph · Agentic AI · LLMOps · LLMs
+🤖  Specialization: RAG · LangGraph · Agentic AI · MCP · LLMOps · LLMs
 ☕  Foundation:     Java 21 · Spring Boot · Kafka · Microservices
 🎯  Domain:         Enterprise BFSI / Wealth Management
 🎓  B.E. Electronics & Telecommunication — CGPA: 8.84
@@ -29,13 +29,14 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 
 ## What I Do
 
-| Area              | Details                                                                                                |
-| ----------------- | ------------------------------------------------------------------------------------------------------ |
-| **Agentic AI**    | LangGraph multi-agent workflows for autonomous task planning, document reasoning & intelligent routing |
-| **RAG Pipelines** | End-to-end retrieval pipelines with vector databases, semantic search & LLM-based response generation  |
-| **LLMOps**        | Token monitoring, cost tracking, latency metrics & LangSmith tracing for production observability      |
-| **AI Serving**    | FastAPI services for query routing, document retrieval & LLM response generation at scale              |
-| **Java Backend**  | Distributed microservices with Spring Boot, Kafka event pipelines & Resilience4j fault tolerance       |
+| Area | Details |
+|------|---------|
+| **Agentic AI** | LangGraph multi-agent & ReAct workflows for autonomous task planning, document reasoning & intelligent routing |
+| **MCP** | Custom Model Context Protocol servers (FastMCP) — LLM-native tool discovery without hardcoded integrations |
+| **RAG Pipelines** | End-to-end retrieval with vector databases, semantic search, RRF & LLM-based response generation |
+| **LLMOps** | Token monitoring, cost tracking, latency metrics & LangSmith tracing for production observability |
+| **AI Serving** | FastAPI services for query routing, document retrieval & LLM response generation at scale |
+| **Java Backend** | Distributed microservices with Spring Boot, Kafka event pipelines & Resilience4j fault tolerance |
 
 ---
 
@@ -50,11 +51,19 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-FF6B35?style=for-the-badge&logoColor=white)
 
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
+![Mistral AI](https://img.shields.io/badge/Mistral_AI-FF7000?style=for-the-badge&logoColor=white)
+![Whisper AI](https://img.shields.io/badge/Whisper_AI-00B4D8?style=for-the-badge&logo=openai&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+
 ![RAG](https://img.shields.io/badge/RAG_Pipelines-8A2BE2?style=for-the-badge&logoColor=white)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-FF4500?style=for-the-badge&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-6C3483?style=for-the-badge&logoColor=white)
 ![Vector DB](https://img.shields.io/badge/Vector_Databases-00897B?style=for-the-badge&logoColor=white)
 ![LLMOps](https://img.shields.io/badge/LLMOps-1565C0?style=for-the-badge&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-F57C00?style=for-the-badge&logoColor=white)
+![RRF](https://img.shields.io/badge/Reciprocal_Rank_Fusion-E91E63?style=for-the-badge&logoColor=white)
 
 **Backend**
 
@@ -85,8 +94,29 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 
 ## Featured Projects
 
-### 🤖 [RAG-Basic-Advance](https://github.com/moreshivam/RAG-Basic-Advance)
+### ✈️ [AI Travel Booking Agent](https://github.com/moreshivam/flight-booking-agent)
+> End-to-end AI travel agent — one natural language prompt delivers real flights, hotels, 7-day weather, currency rates, interactive map, day-by-day itinerary, PDF & .ics calendar export
 
+**Stack:** `Python` `LangGraph` `Groq Llama 3.3 70B` `SerpAPI` `Streamlit` `SQLite` `Folium`
+
+- 6 specialized agents (input parser → flight search → enrichment → hotel search → itinerary → planner) orchestrated via LangGraph StateGraph
+- Parallel agent execution with ThreadPoolExecutor — ~50% latency reduction vs sequential
+- Budget-aware hotel filtering with live exchange rates & conditional routing; SQLite memory for conversational context
+
+---
+
+### 📈 [NSE Stock Recommendation Agent](https://github.com/moreshivam/stock-recommendation-agent)
+> Custom MCP server exposing live NSE stock data as tools discoverable by LangGraph agents — Buy/Sell/Hold recommendations with INR target prices
+
+**Stack:** `Python` `MCP Protocol` `LangGraph` `LangChain` `Groq Llama 3.3 70B` `FastMCP` `yfinance`
+
+- Custom MCP server built from scratch with FastMCP — exposes RSI, moving averages, volume & Google News RSS as MCP tools
+- 4-agent pipeline: Stock Finder → Market Data Agent → News Analyst → Price Recommender with human-in-the-loop decision points
+- Production MCP architecture — MCP client spawns server as subprocess, enabling LLM-native tool discovery
+
+---
+
+### 🤖 [RAG-Basic-Advance](https://github.com/moreshivam/RAG-Basic-Advance)
 > Progressive RAG from foundational retrieval to advanced strategies — CRAG, Adaptive RAG, Self-RAG
 
 **Stack:** `Python` `LangChain` `Groq` `ChromaDB`
@@ -94,7 +124,6 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 ---
 
 ### 🎬 [AI Video Assistant with RAG](https://github.com/moreshivam/ai-video-assistant-with-rag)
-
 > Transcribes, summarizes & extracts insights from YouTube videos with conversational capabilities
 
 **Stack:** `Python` `Groq LLaMA` `Mistral AI` `ChromaDB` `LangChain`
@@ -106,6 +135,10 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 ```
 Accenture — Software Development Analyst                Nov 2022 – Present  |  Pune, India
 ├─ Production RAG banking assistant for TIAA (100K+ daily transactions)
+├─ AI Video Intelligence pipeline — Whisper AI transcription, Mistral AI summarization,
+│  ChromaDB + Reciprocal Rank Fusion RAG for conversational video Q&A
+├─ TIAA Investment Plan Advisor — LangGraph ReAct agentic AI with 12 financial tools
+│  for retirement plan search, comparison, enrollment & projection calculations
 ├─ LangGraph multi-agent workflows — task planning, document reasoning, intent routing
 ├─ FastAPI AI serving layer with LangSmith tracing & LLMOps observability
 ├─ Java 21 + Spring Boot microservices — 35% data access performance improvement
@@ -120,23 +153,13 @@ PTC India — SDE Intern                                  Aug 2022 – Sep 2022 
 
 ## Certifications & Awards
 
-| Badge | Certification                                                            | Date     |
-| ----- | ------------------------------------------------------------------------ | -------- |
-| ☁️    | **AWS Certified Cloud Practitioner** (CLF-C02)                           | Jan 2025 |
-| 🔷    | **Microsoft Azure Fundamentals** (AZ-900)                                | Jan 2023 |
-| 🎓    | **Tech Expressway — Java Full Stack Development**, Accenture             | Jun 2023 |
-| 🏆    | **Extra Mile Award**, Accenture — exceptional dedication & contributions | Nov 2023 |
-| ⭐    | **Performance Recognition Award** at Accenture — 3× recipient            | —        |
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=moreshivam&theme=tokyonight&hide_border=true)
-
-</div>
+| Badge | Certification | Date |
+|-------|--------------|------|
+| ☁️ | **AWS Certified Cloud Practitioner** (CLF-C02) | Jan 2025 |
+| 🔷 | **Microsoft Azure Fundamentals** (AZ-900) | Jan 2023 |
+| 🎓 | **Tech Expressway — Java Full Stack Development**, Accenture | Jun 2023 |
+| 🏆 | **Extra Mile Award**, Accenture — exceptional dedication & contributions | Nov 2023 |
+| ⭐ | **Performance Recognition Award** at Accenture — 3× recipient | — |
 
 ---
 
