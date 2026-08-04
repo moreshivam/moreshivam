@@ -13,7 +13,7 @@
 
 ## About Me
 
-**AI Engineer** at **Accenture** with **3.7+ years** of experience building production-grade intelligent AI systems for enterprise **BFSI** clients.
+**AI Engineer** at **Accenture** with **4+ years** of experience building production-grade intelligent AI systems for enterprise **BFSI** clients.
 
 At Accenture, I built a **production RAG-based banking assistant**, **LangGraph multi-agent workflows**, a **TIAA Investment Plan Advisor** (ReAct agentic AI), and a **FastAPI AI serving layer** for **TIAA** — a leading US wealth management firm — powering systems that process **100K+ daily financial transactions**.
 
@@ -45,6 +45,7 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 **AI / GenAI**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-FF6B6B?style=for-the-badge&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
@@ -105,14 +106,26 @@ At Accenture, I built a **production RAG-based banking assistant**, **LangGraph 
 
 ---
 
-### 📈 [NSE Stock Recommendation Agent](https://github.com/moreshivam/stock-recommendation-agent)
-> Custom MCP server exposing live NSE stock data as tools discoverable by LangGraph agents — Buy/Sell/Hold recommendations with INR target prices
+### 📈 [AlphaSignal MCP](https://github.com/moreshivam/stock-recommendation-agent)
+> Custom MCP server fusing a trained forecasting model with live NSE market data & news sentiment — Buy/Sell/Hold recommendations with INR target prices
 
-**Stack:** `Python` `MCP Protocol` `LangGraph` `LangChain` `Groq Llama 3.3 70B` `FastMCP` `yfinance`
+**Stack:** `Python` `PyTorch` `LightGBM` `FastMCP` `MCP Protocol` `LangGraph` `LangChain` `Groq Llama 3.3 70B` `yfinance`
 
-- Custom MCP server built from scratch with FastMCP — exposes RSI, moving averages, volume & Google News RSS as MCP tools
-- 4-agent pipeline: Stock Finder → Market Data Agent → News Analyst → Price Recommender with human-in-the-loop decision points
-- Production MCP architecture — MCP client spawns server as subprocess, enabling LLM-native tool discovery
+- Custom MCP server built with FastMCP exposing 4 financial tools — NSE stock discovery, live market metrics (RSI, moving averages, volume), Google News RSS sentiment & a trained forecasting model — discoverable via stdio transport (`tools/list`, `tools/call`)
+- Trained & backtested a GRU classifier (benchmarked against a LightGBM baseline) on 10 years of panel OHLCV data across 9 NSE stocks to predict next-day directional price movement with a calibrated confidence score, using chronological train/val/test splits with embargo gaps to prevent lookahead leakage
+- Exposed as a `forecast_price_trend(ticker)` MCP tool — converts the recommendation step from pure LLM inference to LLM + quantitative model fusion
+- 4-agent LangGraph pipeline (Stock Finder → Market Data Agent → News Analyst → Price Recommender) with human-in-the-loop approval; Price Recommender explicitly reconciles the quantitative signal against live news sentiment to produce Buy/Sell/Hold calls
+
+---
+
+### 🧠 [Financial Q&A GPT](https://github.com/moreshivam/fingpt-from-scratch)
+> GPT-style transformer built from first principles in PyTorch — no HuggingFace, no pretrained weights
+
+**Stack:** `Python` `PyTorch` `Custom Tokenizer` `Transformer Architecture` `GPT`
+
+- Implemented self-attention, multi-head attention, positional encoding & a custom character tokenizer from scratch, demonstrating LLM internals beyond API-level usage
+- Fine-tuned a 210K-parameter transformer on a financial Q&A corpus via a pretrain-and-fine-tune pipeline — held-out next-token accuracy improved from 31.2% to 50.6% (+62% relative), validation perplexity cut 2x
+- Quantitative evaluation using teacher-forced accuracy, validation loss & perplexity on held-out data — the same evaluation discipline used in production LLM systems
 
 ---
 
